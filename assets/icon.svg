@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Insurance Caller Pack icon">
+  <rect x="0" y="0" width="512" height="512" rx="96" fill="#0E1A2B"/>
+  <rect x="6" y="6" width="500" height="500" rx="92" fill="none" stroke="#C9A84C" stroke-width="4"/>
+  <!-- Shield -->
+  <path d="M256 84 L386 132 V252 C386 342 332 402 256 430 C180 402 126 342 126 252 V132 Z"
+        fill="#13263F" stroke="#C9A84C" stroke-width="10" stroke-linejoin="round"/>
+  <!-- Handset -->
+  <path d="M196 178 C192 172 198 160 208 156 L226 149 C233 146 241 149 244 156 L255 182 C257 189 255 197 249 201 L238 209 C248 232 264 248 287 258 L295 247 C299 241 307 239 314 241 L340 252 C347 255 350 263 347 270 L340 288 C337 298 327 303 317 300 C262 284 218 240 202 185 C200 183 198 180 196 178 Z"
+        fill="#FFFFFF"/>
+  <!-- Signal arcs -->
+  <path d="M306 168 C322 184 330 198 334 218" fill="none" stroke="#C9A84C" stroke-width="11" stroke-linecap="round"/>
+  <path d="M330 146 C356 172 370 196 376 228" fill="none" stroke="#C9A84C" stroke-width="11" stroke-linecap="round"/>
+</svg>

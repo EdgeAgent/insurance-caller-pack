@@ -1,0 +1,23 @@
+# Secrets — never commit credentials, ever
+.env
+.env.*
+*.key
+*.pem
+credentials*
+secrets*
+
+# Filled-in brokerage data stays with the brokerage's own copy.
+# (The templates in my-brokerage/ are committed; a live installation
+# should keep its filled-in folder in its own private repo.)
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Local working files
+*.log
+*.tmp
